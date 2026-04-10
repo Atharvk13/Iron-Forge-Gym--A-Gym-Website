@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  
+  --color-charcoal: #1a1a1a;
+  --color-power-red: #E63946;
+  --color-amber-accent: #F4A261;
+}
+
+@layer base {
+  body {
+    @apply bg-charcoal text-white font-inter antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bebas tracking-wider;
+  }
+}
+
+@layer utilities {
+  .text-shadow-red {
+    text-shadow: 0 0 10px rgba(230, 57, 70, 0.5);
+  }
+}
